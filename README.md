@@ -1,4 +1,15 @@
 # High-Performance In-Memory Parallel Image Processor
+<img width="960" height="540" alt="Capture" src="https://github.com/user-attachments/assets/1e434be8-a814-4b05-9086-7865cd4d4f65" />
+
+
+
+
+
+
+
+
+
+
 
 ## Setup
 Python 3.9+. 8 GB RAM minimum; 32 GB recommended for the 16/24 GB settings.
